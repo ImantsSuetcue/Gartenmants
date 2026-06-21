@@ -1,0 +1,48 @@
+# Gartenmants – Garden & Landscaping Services Cologne
+
+## About
+Gartenmants is a sole-trader garden and landscaping company run by Imants Sütcü, based in Cologne Ehrenfeld, Germany. Founded with over 10 years of professional experience, Gartenmants serves private homeowners and commercial property management companies (Hausverwaltungen) throughout Cologne and surrounding districts.
+
+## Services
+- **Garden Care (Gartenpflege)** – Year-round garden maintenance including lawn mowing, edge trimming, weeding, bed care, shrub pruning and seasonal clean-ups. Regular monthly or weekly service contracts available.
+- **Hedge Trimming & Care (Heckenschnitt)** – Precision trimming of all hedge types (Thuja, Privet, Hawthorn, Box). Hard cut-backs, topiary shaping, width/height reduction. Green waste disposal on request.
+- **Leaf Removal (Laubentfernung)** – Thorough autumn leaf clearance from lawns, beds, paths and terraces. Eco-friendly disposal.
+- **Winter Service (Winterdienst)** – Snow clearance and gritting of pathways, driveways and car parks. Full-season contracts with documentation – recommended for property managers to fulfil their legal duty of care.
+
+## For Property Managers
+Gartenmants offers tailored service contracts (Pflegeverträge) for property management companies with single or multiple properties. Contracts include all four service categories, transparent invoicing, volume discounts, and optional service documentation. One dedicated contact person throughout.
+
+## Service Area
+Primary: Cologne Ehrenfeld (50823, 50825, 50827)
+Also: Cologne Nippes, Lindenthal, Braunsfeld, Sülz, Klettenberg, Bickendorf, Ossendorf
+
+## Contact
+- Website: https://gartenmants.de
+- Email: info@gartenmants.de
+- Phone: +49 221 XXXXXXX (replace with real number)
+- Availability: Mon–Fri 7:00–18:00, Sat 8:00–14:00 (CET)
+
+## Languages
+- German (primary): https://gartenmants.de/de/
+- English: https://gartenmants.de/en/
+
+## Key Pages
+- DE Homepage: https://gartenmants.de/de/index.html
+- DE Services: https://gartenmants.de/de/leistungen.html
+- DE For Property Managers: https://gartenmants.de/de/hausverwaltungen.html
+- DE About: https://gartenmants.de/de/ueber-uns.html
+- DE Gallery: https://gartenmants.de/de/galerie.html
+- DE FAQ: https://gartenmants.de/de/faq.html
+- DE Contact / Quote: https://gartenmants.de/de/kontakt.html
+- EN Homepage: https://gartenmants.de/en/index.html
+- EN Services: https://gartenmants.de/en/services.html
+- EN For Property Managers: https://gartenmants.de/en/commercial.html
+
+## Pricing
+All quotes are free and non-binding. Prices depend on garden size, hedge type and scope of work. Hedge trimming from approx. €80–120 for small hedges. Service contract pricing individual.
+
+## Legal
+Sole trader (Einzelunternehmen). Registered with Handwerkskammer zu Köln. VAT number available on request.
+
+## Quote Request
+Primary CTA across the site: "Kostenvoranschlag anfordern" (DE) / "Request a Quote" (EN). Online form at /de/kontakt.html and /en/contact.html supports photo uploads via Web3Forms.
